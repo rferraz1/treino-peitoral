@@ -1,0 +1,6 @@
+node_modules
+.next
+.npm-cache
+build-gifs*
+build-gifs-peitoral*
+.DS_Store
